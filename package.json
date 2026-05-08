@@ -1,0 +1,20 @@
+{
+  "name": "hibai-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp auto-reply bot for HibAI - Moroccan Darija",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "build:client": "cd client && npm install && npm run build",
+    "build": "npm run build:client",
+    "postinstall": "npm run build:client"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "openai": "^4.67.0"
+  }
+}
